@@ -1,0 +1,13 @@
+Brazil, standard (calibration)                 n=  672 loss    0.2% Vrel 1.003 Irel 0.998
+Brazil, standard (independent test)            n=  282 loss   -0.8% Vrel 1.004 Irel 1.010
+Brazil, full shading of one panel              n= 5898 loss   27.9% Vrel 1.105 Irel 0.649
+Brazil, partial shading of one panel           n= 5808 loss    6.3% Vrel 0.944 Irel 0.996
+Brazil, short circuit of one panel             n= 5898 loss   17.6% Vrel 0.832 Irel 0.994
+Brazil, electric arc                           n=  960 loss   12.6% Vrel 0.985 Irel 0.894
+Réunion, healthy (calibration)                 n= 2016 loss    0.2% Vrel 1.002 Irel 0.997
+Réunion, healthy (independent test, 2023)      n=  616 loss    1.9% Vrel 0.992 Irel 0.990
+Réunion, whole modules (2.x)                   n=    7 loss   33.3% Vrel 0.861 Irel 0.960
+Réunion, module portion (3.x)                  n=   10 loss   12.8% Vrel 0.883 Irel 0.986
+Réunion, intermittent (4)                      n=   63 loss   18.7% Vrel 0.863 Irel 0.943
+{'auc': 0.9911119016391605, 'ci': [0.983006405618561, 0.996365560239619], 'median_full': 0.2787841775440294, 'median_partial': 0.06312540361947627, 'n_full': 5898, 'n_partial': 5808} {'auc': 0.980274695376053, 'n': 3408}
+{'brazil_G300': 12660, 'brazil_train': 8970, 'brazil_test': 3690, 'brazil_test_healthy': 282, 'brazil_cal_windows': 672, 'brazil_cal_cycles': 112, 'reunion_hours': 2712, 'reunion_pos': 80, 'reunion_pos_days': 17, 'reunion_cal': 2016, 'reunion_test_neg': 616, 'reunion_pos_by_type': {'2.x': 7, '3.x': 10, '4': 63}, 'reunion_partial_labelled_hours_removed': 14, 'brazil_cycles_test_blocks': 14, 'brazil_test_cycles': 62, 'reunion_strict_pos': 69, 'reunion_share_ge_09': 69, 'reunion_episode_runs': 17, 'reunion_episodes': 17, 'brazil_shading_files': 12}

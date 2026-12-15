@@ -1,0 +1,12 @@
+item,value
+n_pos_primary,80
+n_pos_strict,69
+n_removed,11
+"B_to_R xgb | physics-normalised (loss,Vrel,Irel)","{""auc"": 0.9714732766151428, ""ci"": [0.9281833242213373, 0.994033045108397]}"
+B_to_R logreg | loss only,"{""auc"": 0.9706145303971391, ""ci"": [0.908034192292756, 0.9981994669066753]}"
+B_to_R xgb | loss only,"{""auc"": 0.9637210369110107, ""ci"": [0.911717429727335, 0.9883726121262458]}"
+"within_R xgb | physics-normalised (loss,Vrel,Irel)",0.987603121516165
+within_R logreg | loss only,0.9672463768115942
+"recall by type, xgb | physics-normalised (loss,Vrel,Irel)","{""2.x"": {""n"": 7, ""detected"": 1.0}, ""3.x"": {""n"": 10, ""detected"": 1.0}, ""4"": {""n"": 63, ""detected"": 0.9682539682539683}, ""healthy"": {""n"": 616, ""detected"": 0.17045454545454544}}"
+"recall by type, logreg | loss only","{""2.x"": {""n"": 7, ""detected"": 1.0}, ""3.x"": {""n"": 10, ""detected"": 1.0}, ""4"": {""n"": 63, ""detected"": 0.9682539682539683}, ""healthy"": {""n"": 616, ""detected"": 0.1737012987012987}}"
+"recall by type, logreg | physics-normalised (loss,Vrel,Irel)","{""2.x"": {""n"": 7, ""detected"": 1.0}, ""3.x"": {""n"": 10, ""detected"": 1.0}, ""4"": {""n"": 63, ""detected"": 0.9682539682539683}, ""healthy"": {""n"": 616, ""detected"": 0.09902597402597403}}"

@@ -5,8 +5,8 @@
 For each site, a reference describes healthy behaviour as a function of irradiance `G` (W m⁻²) and ambient temperature `Ta` (°C). It is fitted by ordinary least squares on **healthy training data of that site only**:
 
 ```
-P_ref = G (a_P + b_P Ta + c_P G)
-I_ref = G (a_I + b_I Ta + c_I G)
+P_ref = a_0P + G (a_P + b_P Ta + c_P G)
+I_ref = a_0I + G (a_I + b_I Ta + c_I G)
 V_ref = d0 + d1 ln G + d2 Ta + d3 (ln G)^2
 ```
 
@@ -36,3 +36,11 @@ ROC-AUC (primary), balanced accuracy at a 0.5 threshold (secondary). Uncertainty
 ## Further analyses
 
 Severity (full vs partial shading) by AUC of the relative loss; panel localisation with window means, ripple statistics and all window features (chance = 1/6); robustness to multiplicative noise (1–20%) on `G` and `Ta` and to missing irradiance (median imputation), without retraining; interpretability by exact tree SHAP of the XGBoost detector; model size and cost.
+
+
+## Revised evaluation protocol (v2)
+* Calibration = healthy windows of the first 70% of Brazilian cycles (672 windows, 112 cycles) / healthy Réunion hours of Oct 2021–Dec 2022 (2,016). Test sets are disjoint from them: last 30% of Brazilian cycles (3,690 windows, 282 healthy); Réunion shaded hours + 616 healthy hours of Jan–Apr 2023.
+* Within La Réunion: leave-fault-day-out (day ± 1 excluded) with the reference refitted in each fold.
+* Bootstrap: 2,000 block resamples shared by all configurations on one test set; blocks of 5 cycles (Brazil, all files at once) and 3 calendar days (La Réunion); p = 2·min(P(Δ* ≥ 0), P(Δ* ≤ 0)), floored at 1/2000; Holm over the six planned comparisons; equivalence if the 90% interval of ΔAUC lies within ±0.03.
+* Réunion label: hour shaded if the share of labelled records > 0.5; hours with 0 < share ≤ 0.5 excluded; healthy if share = 0.
+* Metrics: ROC-AUC, PR-AUC (average precision), precision, recall, F1, FPR, balanced accuracy at threshold 0.5.

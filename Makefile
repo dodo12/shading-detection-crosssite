@@ -4,9 +4,13 @@ all: prepare analysis figures tables check
 prepare:
 	$(PY) src/prepare_reunion.py
 analysis:
-	$(PY) src/feasibility_localisation.py
-	$(PY) src/detect_transfer.py
-	$(PY) src/extra_analyses.py
+	$(PY) src/run_main.py
+	$(PY) src/run_baselines.py
+	$(PY) src/run_calibration.py
+	$(PY) src/run_faults.py
+	$(PY) src/run_robustness.py
+	$(PY) src/localisation_ci.py
+	$(PY) src/run_extra.py
 figures:
 	$(PY) src/make_figures.py
 tables:

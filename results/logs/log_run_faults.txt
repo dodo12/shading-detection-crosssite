@@ -1,0 +1,31 @@
+n {'Standard': {'train': 672, 'test': 282}, 'Full_Shading': {'train': 4200, 'test': 1698}, 'Partial_shading': {'train': 4098, 'test': 1710}, 'Short_circuit': {'train': 4194, 'test': 1704}, 'Electric_arc': {'train': 684, 'test': 276}}
+signature {'Electric_arc': {'n': 960, 'loss': 0.126, 'Vrel': 0.985, 'Irel': 0.894}, 'Full_Shading': {'n': 5898, 'loss': 0.279, 'Vrel': 1.105, 'Irel': 0.649}, 'Partial_shading': {'n': 5808, 'loss': 0.063, 'Vrel': 0.944, 'Irel': 0.996}, 'Short_circuit': {'n': 5898, 'loss': 0.176, 'Vrel': 0.832, 'Irel': 0.994}, 'Standard': {'n': 954, 'loss': -0.0, 'Vrel': 1.003, 'Irel': 1.0}}
+
+flag rate (prob>0.5) on test windows
+  logreg | loss only                         {'Standard': 0.106, 'Full_Shading': 1.0, 'Partial_shading': 0.561, 'Short_circuit': 1.0, 'Electric_arc': 0.728}
+  logreg | physics-normalised (loss,Vrel,Irel) {'Standard': 0.043, 'Full_Shading': 0.996, 'Partial_shading': 0.684, 'Short_circuit': 1.0, 'Electric_arc': 0.652}
+  xgb | physics-normalised (loss,Vrel,Irel)  {'Standard': 0.113, 'Full_Shading': 1.0, 'Partial_shading': 0.85, 'Short_circuit': 1.0, 'Electric_arc': 0.793}
+  mlp | physics-normalised (loss,Vrel,Irel)  {'Standard': 0.298, 'Full_Shading': 1.0, 'Partial_shading': 0.982, 'Short_circuit': 1.0, 'Electric_arc': 0.826}
+  xgb | raw (G,T,V,I,P)                      {'Standard': 0.209, 'Full_Shading': 0.996, 'Partial_shading': 0.888, 'Short_circuit': 1.0, 'Electric_arc': 0.471}
+  ℓ > healthy 99th percentile                {'Standard': 0.0, 'Full_Shading': 1.0, 'Partial_shading': 0.257, 'Short_circuit': 0.996, 'Electric_arc': 0.58}
+
+AUC shading vs other faults
+  logreg | loss only                         0.496 [0.451, 0.539]
+  logreg | physics-normalised (loss,Vrel,Irel) 0.196 [0.135, 0.273]
+  xgb | physics-normalised (loss,Vrel,Irel)  0.180 [0.14, 0.223]
+  mlp | physics-normalised (loss,Vrel,Irel)  0.161 [0.119, 0.214]
+  xgb | raw (G,T,V,I,P)                      0.311 [0.25, 0.37]
+  ℓ                                          0.496 [0.451, 0.539]
+partial vs SC, Vrel {'auc': 0.9881417648189331, 'ci': [0.9763280620179542, 1.0]} loss {'auc': 0.04698198940230074, 'ci': [0.015666475136106976, 0.0895357156747141]}
+
+four-class
+  logreg | physics-normalised (loss,Vrel,Irel) BA 0.792 [0.761, 0.823] recall {'healthy': 0.915, 'shading': 0.561, 'short circuit': 0.993, 'arc': 0.699}
+  logreg | normalised + G,T                  BA 0.803 [0.774, 0.829] recall {'healthy': 0.915, 'shading': 0.582, 'short circuit': 0.993, 'arc': 0.721}
+  logreg | raw (G,T,V,I,P)                   BA 0.695 [0.652, 0.733] recall {'healthy': 0.936, 'shading': 0.434, 'short circuit': 0.993, 'arc': 0.417}
+  xgb | physics-normalised (loss,Vrel,Irel)  BA 0.832 [0.803, 0.863] recall {'healthy': 0.869, 'shading': 0.759, 'short circuit': 0.994, 'arc': 0.707}
+  xgb | normalised + G,T                     BA 0.845 [0.817, 0.874] recall {'healthy': 0.894, 'shading': 0.838, 'short circuit': 0.994, 'arc': 0.656}
+  xgb | raw (G,T,V,I,P)                      BA 0.778 [0.731, 0.827] recall {'healthy': 0.787, 'shading': 0.747, 'short circuit': 0.989, 'arc': 0.587}
+[[ 245   24    0   13]
+ [ 262 2586  300  260]
+ [   0   11 1693    0]
+ [  57   24    0  195]]

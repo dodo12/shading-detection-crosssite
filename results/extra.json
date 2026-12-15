@@ -1,0 +1,155 @@
+{
+ "signature": {
+  "Brazil, standard (calibration)": {
+   "n": 672,
+   "loss": 0.002261216539218125,
+   "Vrel": 1.0029630401071823,
+   "Irel": 0.9982481619151824,
+   "loss_iqr": [
+    -0.018822904522933726,
+    0.018808366021244416
+   ]
+  },
+  "Brazil, standard (independent test)": {
+   "n": 282,
+   "loss": -0.0077799220516513445,
+   "Vrel": 1.003917116388124,
+   "Irel": 1.0101217587160458,
+   "loss_iqr": [
+    -0.0324846018431712,
+    0.01684861682086633
+   ]
+  },
+  "Brazil, full shading of one panel": {
+   "n": 5898,
+   "loss": 0.2787841775440294,
+   "Vrel": 1.1053516176387401,
+   "Irel": 0.6490403603914925,
+   "loss_iqr": [
+    0.22060988449106742,
+    0.31937776350615443
+   ]
+  },
+  "Brazil, partial shading of one panel": {
+   "n": 5808,
+   "loss": 0.06312540361947627,
+   "Vrel": 0.9438630039774295,
+   "Irel": 0.9960028788974151,
+   "loss_iqr": [
+    0.0396469855553446,
+    0.08633677221280461
+   ]
+  },
+  "Brazil, short circuit of one panel": {
+   "n": 5898,
+   "loss": 0.17603217600508114,
+   "Vrel": 0.8315476964762865,
+   "Irel": 0.9935851478483955,
+   "loss_iqr": [
+    0.15497627415132065,
+    0.19557823191865129
+   ]
+  },
+  "Brazil, electric arc": {
+   "n": 960,
+   "loss": 0.12580806074304757,
+   "Vrel": 0.9853617523243173,
+   "Irel": 0.8939355532453823,
+   "loss_iqr": [
+    0.060016533612862744,
+    0.17797767769955447
+   ]
+  },
+  "R\u00e9union, healthy (calibration)": {
+   "n": 2016,
+   "loss": 0.0018649884180530485,
+   "Vrel": 1.0020227845906273,
+   "Irel": 0.9967563481316417,
+   "loss_iqr": [
+    -0.029178874126248533,
+    0.028134932750207148
+   ]
+  },
+  "R\u00e9union, healthy (independent test, 2023)": {
+   "n": 616,
+   "loss": 0.01850708190724132,
+   "Vrel": 0.992261978409422,
+   "Irel": 0.9902820315641873,
+   "loss_iqr": [
+    -0.00548131821976916,
+    0.03646235364239936
+   ]
+  },
+  "R\u00e9union, whole modules (2.x)": {
+   "n": 7,
+   "loss": 0.3329137958678333,
+   "Vrel": 0.8612275126464908,
+   "Irel": 0.9597716957086156,
+   "loss_iqr": [
+    0.15145668266197032,
+    0.37643748091276236
+   ]
+  },
+  "R\u00e9union, module portion (3.x)": {
+   "n": 10,
+   "loss": 0.1283956185922534,
+   "Vrel": 0.8826423757225881,
+   "Irel": 0.985673610438793,
+   "loss_iqr": [
+    0.11953024885935365,
+    0.14124340354267026
+   ]
+  },
+  "R\u00e9union, intermittent (4)": {
+   "n": 63,
+   "loss": 0.1867140139149398,
+   "Vrel": 0.8626105216898038,
+   "Irel": 0.9434438860876871,
+   "loss_iqr": [
+    0.16107509600886322,
+    0.3298174394158326
+   ]
+  }
+ },
+ "severity": {
+  "auc": 0.9911119016391605,
+  "ci": [
+   0.983006405618561,
+   0.996365560239619
+  ],
+  "median_full": 0.2787841775440294,
+  "median_partial": 0.06312540361947627,
+  "n_full": 5898,
+  "n_partial": 5808
+ },
+ "severity_test_only": {
+  "auc": 0.980274695376053,
+  "n": 3408
+ },
+ "facts": {
+  "brazil_G300": 12660,
+  "brazil_train": 8970,
+  "brazil_test": 3690,
+  "brazil_test_healthy": 282,
+  "brazil_cal_windows": 672,
+  "brazil_cal_cycles": 112,
+  "reunion_hours": 2712,
+  "reunion_pos": 80,
+  "reunion_pos_days": 17,
+  "reunion_cal": 2016,
+  "reunion_test_neg": 616,
+  "reunion_pos_by_type": {
+   "2.x": 7,
+   "3.x": 10,
+   "4": 63
+  },
+  "reunion_partial_labelled_hours_removed": 14,
+  "brazil_cycles_test_blocks": 14,
+  "brazil_test_cycles": 62,
+  "reunion_strict_pos": 69,
+  "reunion_share_ge_09": 69,
+  "reunion_episode_runs": 17,
+  "reunion_episodes": 17,
+  "brazil_shading_files": 12
+ }
+}

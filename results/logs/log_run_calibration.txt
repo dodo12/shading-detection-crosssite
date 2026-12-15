@@ -1,0 +1,18 @@
+
+B_to_R full units 2016
+  n=   10 xgb-norm 0.960 [0.880,0.984] | xgb-loss 0.926 | logreg-loss 0.960 [0.864,0.979] | rule AUC 0.960 FPR 0.193 rec 0.931 F1 0.605 thr 0.069 || chron xgb-norm 0.967 logreg-loss 0.964 rule FPR 0.081
+  n=   20 xgb-norm 0.973 [0.957,0.985] | xgb-loss 0.956 | logreg-loss 0.972 [0.962,0.979] | rule AUC 0.972 FPR 0.043 rec 0.864 F1 0.790 thr 0.115 || chron xgb-norm 0.969 logreg-loss 0.967 rule FPR 0.167
+  n=   50 xgb-norm 0.976 [0.968,0.984] | xgb-loss 0.963 | logreg-loss 0.973 [0.965,0.979] | rule AUC 0.973 FPR 0.014 rec 0.773 F1 0.807 thr 0.140 || chron xgb-norm 0.979 logreg-loss 0.969 rule FPR 0.036
+  n=  100 xgb-norm 0.977 [0.971,0.983] | xgb-loss 0.963 | logreg-loss 0.973 [0.967,0.977] | rule AUC 0.973 FPR 0.011 rec 0.723 F1 0.784 thr 0.151 || chron xgb-norm 0.983 logreg-loss 0.971 rule FPR 0.067
+  n=  250 xgb-norm 0.976 [0.973,0.979] | xgb-loss 0.965 | logreg-loss 0.973 [0.969,0.976] | rule AUC 0.973 FPR 0.008 rec 0.655 F1 0.752 thr 0.162 || chron xgb-norm 0.978 logreg-loss 0.974 rule FPR 0.036
+  n=  500 xgb-norm 0.975 [0.972,0.979] | xgb-loss 0.966 | logreg-loss 0.973 [0.971,0.975] | rule AUC 0.973 FPR 0.006 rec 0.587 F1 0.715 thr 0.171 || chron xgb-norm 0.978 logreg-loss 0.971 rule FPR 0.028
+  n= 1000 xgb-norm 0.976 [0.973,0.978] | xgb-loss 0.966 | logreg-loss 0.973 [0.972,0.974] | rule AUC 0.973 FPR 0.006 rec 0.566 F1 0.701 thr 0.173 || chron xgb-norm 0.976 logreg-loss 0.973 rule FPR 0.003
+  n= 2016 xgb-norm 0.974 [0.974,0.974] | xgb-loss 0.967 | logreg-loss 0.973 [0.973,0.973] | rule AUC 0.973 FPR 0.006 rec 0.550 F1 0.687 thr 0.173 || chron xgb-norm 0.974 logreg-loss 0.973 rule FPR 0.006
+
+R_to_B full units 112
+  n=    5 xgb-norm 0.788 [0.632,0.903] | xgb-loss 0.719 | logreg-loss 0.883 [0.709,0.947] | rule AUC 0.883 FPR 0.336 rec 0.877 F1 0.917 thr 0.014 || chron xgb-norm 0.780 logreg-loss 0.874 rule FPR 0.298
+  n=   10 xgb-norm 0.846 [0.751,0.923] | xgb-loss 0.732 | logreg-loss 0.931 [0.893,0.953] | rule AUC 0.931 FPR 0.149 rec 0.820 F1 0.892 thr 0.043 || chron xgb-norm 0.789 logreg-loss 0.923 rule FPR 0.021
+  n=   20 xgb-norm 0.854 [0.796,0.897] | xgb-loss 0.721 | logreg-loss 0.942 [0.924,0.953] | rule AUC 0.942 FPR 0.070 rec 0.722 F1 0.833 thr 0.060 || chron xgb-norm 0.816 logreg-loss 0.951 rule FPR 0.000
+  n=   40 xgb-norm 0.859 [0.832,0.884] | xgb-loss 0.721 | logreg-loss 0.944 [0.929,0.952] | rule AUC 0.944 FPR 0.030 rec 0.661 F1 0.793 thr 0.073 || chron xgb-norm 0.849 logreg-loss 0.954 rule FPR 0.000
+  n=   80 xgb-norm 0.861 [0.846,0.875] | xgb-loss 0.714 | logreg-loss 0.947 [0.941,0.951] | rule AUC 0.947 FPR 0.005 rec 0.628 F1 0.771 thr 0.081 || chron xgb-norm 0.842 logreg-loss 0.946 rule FPR 0.000
+  n=  112 xgb-norm 0.865 [0.865,0.865] | xgb-loss 0.717 | logreg-loss 0.946 [0.946,0.946] | rule AUC 0.946 FPR 0.000 rec 0.627 F1 0.771 thr 0.081 || chron xgb-norm 0.865 logreg-loss 0.946 rule FPR 0.000

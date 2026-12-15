@@ -10,14 +10,19 @@ make all
 | Step | Command | Output |
 |---|---|---|
 | 1 | `python src/prepare_reunion.py` | `data/derived/reunion_hourly_qc.csv`, `results/reunion_qc_log.csv` |
-| 2 | `python src/feasibility_localisation.py` | `results/feasibility_localisation.json` |
-| 3 | `python src/detect_transfer.py` | `results/detect_transfer.json` |
-| 4 | `python src/extra_analyses.py` | `results/extra_analyses.json` |
-| 5 | `python src/make_figures.py` | `figures/*.png`, `figures/*.pdf`, `results/facts.json` |
-| 6 | `python src/make_supplementary_tables.py` | `results/tables/*.csv`, `docs/SUPPLEMENTARY_TABLES.md` |
-| 7 | `python tests/check_key_numbers.py` | pass/fail on the main numbers |
+| 2 | `python src/run_main.py` | `results/main.json` |
+| 3 | `python src/run_baselines.py` | `results/baselines.json` |
+| 4 | `python src/run_calibration.py` | `results/calibration_sensitivity.json` |
+| 5 | `python src/run_faults.py` | `results/fault_discrimination.json` |
+| 6 | `python src/run_robustness.py` | `results/robustness_v2.json` |
+| 7 | `python src/localisation_ci.py` | `results/localisation_ci.json` |
+| 8 | `python src/run_extra.py` | `results/extra.json` |
+| 9 | `python src/make_figures.py` | `figures/*.png`, `figures/*.pdf` |
+| 10 | `python src/make_supplementary_tables.py` | `results/tables/*.csv`, `docs/SUPPLEMENTARY_TABLES.md` |
+| 11 | `python tests/check_key_numbers.py` | pass/fail on the main numbers |
 
-Step 3 must run before steps 4–6 (they read its output). Steps 2–4 take the derived inputs only; the raw third-party files are needed only to regenerate `ppgen_windows.csv` (`src/audit_extract_ppgen.py`).
+Step 2 must run before steps 3, 9 and 10 (they read its output). Steps 2–8 take the derived inputs only. Requires `tabulate` for step 10 (`pip install tabulate`).
+
 
 ## Regenerating the Brazilian window features from the raw files
 Download the 20 CSV files from the Mendeley Data page into `data/raw/`, then:

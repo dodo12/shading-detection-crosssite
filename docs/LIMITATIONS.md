@@ -9,3 +9,11 @@
 - **Exploratory comparisons.** The six paired comparisons were selected after inspecting descriptive results; Holm correction is applied but the set is exploratory.
 - **Waveform-level analysis not performed.** `src/extract_ppgen_spectral.py` (spectral features and a raw-waveform subsample, for the panel-localisation question) was tested on a synthetic file of the documented layout only; no result in this repository depends on it. No temporal deep-learning model was evaluated, because neither dataset offers the temporal structure that would justify one.
 - **Robustness figures** are for models trained on clean data and not retrained under perturbation.
+
+
+## Added after review
+* 17 independent shading episodes at La Réunion; the 12 Brazilian shading files share acquisition cycles and are not independent episodes.
+* Healthy and shaded Brazilian windows of one cycle index are exposed to similar weather (favourable to detection).
+* The reference needs recent healthy data of the target site (≈20 hours/10–20 cycles to rank, ≈100 hours/40–80 cycles for a threshold).
+* The detectors respond to abnormal loss: short circuits and arcs are flagged as shading.
+* Sensor-error scenarios are idealised (independent Gaussian errors, constant biases); no retraining on perturbed data.

@@ -1,0 +1,105 @@
+
+B_to_R prevalence 0.115 healthy q99 cal 0.173
+  PR indicator (healthy-quantile threshold)      AUC 0.971 AP 0.915 thr 0.172 P 0.929 R 0.650 F1 0.765 FPR 0.006 BA 0.822
+  Relative loss, fixed 5 %                       AUC 0.973 AP 0.929 thr 0.050 P 0.517 R 0.975 F1 0.675 FPR 0.119 BA 0.928
+  Relative loss, fixed 10 %                      AUC 0.973 AP 0.929 thr 0.100 P 0.828 R 0.963 F1 0.890 FPR 0.026 BA 0.968
+  Relative loss, healthy 99th percentile         AUC 0.973 AP 0.929 thr 0.173 P 0.917 R 0.550 F1 0.687 FPR 0.006 BA 0.772
+  Relative loss, Youden threshold from source    AUC 0.973 AP 0.929 thr 0.034 P 0.310 R 0.975 F1 0.470 FPR 0.282 BA 0.846
+  Logistic, relative loss only                   AUC 0.973 AP 0.929 thr 0.500 P 0.422 R 0.975 F1 0.589 FPR 0.174 BA 0.901
+  Logistic, normalised (ℓ, Vrel, Irel)           AUC 0.979 AP 0.975 thr 0.500 P 0.561 R 0.975 F1 0.712 FPR 0.099 BA 0.938
+  XGBoost, normalised                            AUC 0.974 AP 0.824 thr 0.500 P 0.426 R 0.975 F1 0.593 FPR 0.170 BA 0.902
+  MLP, normalised                                AUC 0.980 AP 0.971 thr 0.500 P 0.273 R 0.975 F1 0.426 FPR 0.338 BA 0.819
+  XGBoost, raw                                   AUC 0.497 AP 0.323 thr 0.500 P 0.103 R 0.700 F1 0.180 FPR 0.791 BA 0.455
+
+R_to_B prevalence 0.924 healthy q99 cal 0.081
+  PR indicator (healthy-quantile threshold)      AUC 0.870 AP 0.988 thr 0.116 P 1.000 R 0.610 F1 0.758 FPR 0.000 BA 0.805
+  Relative loss, fixed 5 %                       AUC 0.946 AP 0.995 thr 0.050 P 0.990 R 0.759 F1 0.859 FPR 0.092 BA 0.833
+  Relative loss, fixed 10 %                      AUC 0.946 AP 0.995 thr 0.100 P 1.000 R 0.565 F1 0.722 FPR 0.000 BA 0.783
+  Relative loss, healthy 99th percentile         AUC 0.946 AP 0.995 thr 0.081 P 1.000 R 0.627 F1 0.771 FPR 0.000 BA 0.814
+  Relative loss, Youden threshold from source    AUC 0.946 AP 0.995 thr 0.108 P 1.000 R 0.555 F1 0.713 FPR 0.000 BA 0.777
+  Logistic, relative loss only                   AUC 0.946 AP 0.995 thr 0.500 P 1.000 R 0.572 F1 0.728 FPR 0.000 BA 0.786
+  Logistic, normalised (ℓ, Vrel, Irel)           AUC 0.621 AP 0.963 thr 0.500 P 1.000 R 0.266 F1 0.420 FPR 0.000 BA 0.633
+  XGBoost, normalised                            AUC 0.865 AP 0.987 thr 0.500 P 1.000 R 0.384 F1 0.555 FPR 0.000 BA 0.692
+  MLP, normalised                                AUC 0.565 AP 0.957 thr 0.500 P 1.000 R 0.102 F1 0.185 FPR 0.000 BA 0.551
+  XGBoost, raw                                   AUC 0.459 AP 0.927 thr 0.500 P 0.919 R 0.767 F1 0.836 FPR 0.819 BA 0.474
+
+within_B prevalence 0.924 healthy q99 cal 0.081
+  PR indicator (healthy-quantile threshold)      AUC 0.870 AP 0.988 thr 0.116 P 1.000 R 0.610 F1 0.758 FPR 0.000 BA 0.805
+  Relative loss, fixed 5 %                       AUC 0.946 AP 0.995 thr 0.050 P 0.990 R 0.759 F1 0.859 FPR 0.092 BA 0.833
+  Relative loss, fixed 10 %                      AUC 0.946 AP 0.995 thr 0.100 P 1.000 R 0.565 F1 0.722 FPR 0.000 BA 0.783
+  Relative loss, healthy 99th percentile         AUC 0.946 AP 0.995 thr 0.081 P 1.000 R 0.627 F1 0.771 FPR 0.000 BA 0.814
+  Relative loss, Youden threshold from source    AUC 0.946 AP 0.995 thr 0.034 P 0.986 R 0.857 F1 0.917 FPR 0.149 BA 0.854
+  Logistic, relative loss only                   AUC 0.946 AP 0.995 thr 0.500 P 0.989 R 0.780 F1 0.872 FPR 0.106 BA 0.837
+  Logistic, normalised (ℓ, Vrel, Irel)           AUC 0.974 AP 0.998 thr 0.500 P 0.996 R 0.840 F1 0.911 FPR 0.043 BA 0.899
+  XGBoost, normalised                            AUC 0.968 AP 0.997 thr 0.500 P 0.990 R 0.925 F1 0.956 FPR 0.113 BA 0.906
+  MLP, normalised                                AUC 0.981 AP 0.998 thr 0.500 P 0.976 R 0.991 F1 0.983 FPR 0.298 BA 0.847
+  XGBoost, raw                                   AUC 0.951 AP 0.995 thr 0.500 P 0.982 R 0.942 F1 0.962 FPR 0.209 BA 0.866
+
+within_R prevalence 0.115 healthy q99 cal 0.173
+  PR indicator (healthy-quantile threshold)      AUC 0.971 AP 0.915 thr 0.172 P 0.929 R 0.650 F1 0.765 FPR 0.006 BA 0.822
+  Relative loss, fixed 5 %                       AUC 0.973 AP 0.929 thr 0.050 P 0.517 R 0.975 F1 0.675 FPR 0.119 BA 0.928
+  Relative loss, fixed 10 %                      AUC 0.973 AP 0.929 thr 0.100 P 0.828 R 0.963 F1 0.890 FPR 0.026 BA 0.968
+  Relative loss, healthy 99th percentile         AUC 0.973 AP 0.929 thr 0.173 P 0.917 R 0.550 F1 0.687 FPR 0.006 BA 0.772
+  Logistic, relative loss only                   AUC 0.970 AP 0.910 thr 0.500 P 0.802 R 0.963 F1 0.875 FPR 0.029 BA 0.967
+  Logistic, normalised (ℓ, Vrel, Irel)           AUC 0.978 AP 0.972 thr 0.500 P 0.939 R 0.963 F1 0.951 FPR 0.008 BA 0.977
+  XGBoost, normalised                            AUC 0.982 AP 0.974 thr 0.500 P 0.959 R 0.887 F1 0.922 FPR 0.005 BA 0.941
+  MLP, normalised                                AUC 0.965 AP 0.922 thr 0.500 P 0.952 R 0.750 F1 0.839 FPR 0.005 BA 0.873
+  XGBoost, raw                                   AUC 0.989 AP 0.968 thr 0.500 P 0.945 R 0.863 F1 0.902 FPR 0.006 BA 0.928
+
+Pairs
+  B_to_R: loss − PR 0.0023 [0.001, 0.005] 0.0005
+  R_to_B: loss − PR 0.0767 [0.025, 0.103] 0.007
+  within_B: loss − PR 0.0767 [0.025, 0.103] 0.007
+  within_R: loss − PR 0.0023 [0.001, 0.005] 0.0005
+  B_to_R: loss − XGBoost normalised -0.0009 [-0.02, 0.011] 0.908
+  R_to_B: loss − XGBoost normalised 0.0817 [-0.004, 0.175] 0.059
+  within_B: loss − XGBoost normalised -0.0213 [-0.056, 0.015] 0.284
+
+ACF {
+"G_cycle_acf": {
+"1": 0.5614747549921109,
+"2": 0.42820140666850187,
+"3": 0.268040175783138,
+"4": 0.16567338601987416,
+"5": 0.08541889170906046,
+"6": -0.06139315341395912,
+"8": -0.21057372535817323,
+"10": -0.20367537663234347
+},
+"loss_cycle_acf_standard": {
+"1": 0.38299483930695716,
+"2": 0.20411643384563066,
+"3": 0.11888952627645302,
+"4": -0.032836998848919136,
+"5": 0.0028155657312081274,
+"6": 0.017414235619439868
+},
+"G_crosscond_mean_r": 0.6062106220330223,
+"G_crosscond_min_r": 0.11229701418825169,
+"reunion_loss_daily_mean_acf": {
+"1": 0.31266908289214307,
+"2": 0.20300491065251408,
+"3": 0.07975717908973501,
+"7": 0.027933346111159302
+},
+"reunion_loss_hourly_lag1_r": 0.7109087064625038
+}
+
+CI width by block size
+  Brazil within, block=1 cycles {'lo': 0.944, 'hi': 0.987, 'width': 0.042, 'blocks': 62}
+  Brazil R->B, block=1 cycles {'lo': 0.818, 'hi': 0.908, 'width': 0.091, 'blocks': 62}
+  Brazil within, block=2 cycles {'lo': 0.944, 'hi': 0.986, 'width': 0.042, 'blocks': 34}
+  Brazil R->B, block=2 cycles {'lo': 0.804, 'hi': 0.918, 'width': 0.114, 'blocks': 34}
+  Brazil within, block=5 cycles {'lo': 0.952, 'hi': 0.985, 'width': 0.033, 'blocks': 14}
+  Brazil R->B, block=5 cycles {'lo': 0.795, 'hi': 0.928, 'width': 0.133, 'blocks': 14}
+  Brazil within, block=10 cycles {'lo': 0.954, 'hi': 0.984, 'width': 0.029, 'blocks': 8}
+  Brazil R->B, block=10 cycles {'lo': 0.773, 'hi': 0.938, 'width': 0.165, 'blocks': 8}
+  Brazil within, block=20 cycles {'lo': 0.955, 'hi': 0.983, 'width': 0.027, 'blocks': 5}
+  Brazil R->B, block=20 cycles {'lo': 0.756, 'hi': 0.942, 'width': 0.187, 'blocks': 5}
+  Brazil within, iid windows {'lo': 0.96, 'hi': 0.975, 'width': 0.015, 'blocks': 3690}
+  Brazil R->B, iid windows {'lo': 0.847, 'hi': 0.883, 'width': 0.036, 'blocks': 3690}
+  Réunion B->R, block=1 day(s) {'lo': 0.949, 'hi': 0.993, 'width': 0.044, 'blocks': 104}
+  Réunion B->R, block=2 day(s) {'lo': 0.941, 'hi': 0.993, 'width': 0.052, 'blocks': 59}
+  Réunion B->R, block=3 day(s) {'lo': 0.94, 'hi': 0.993, 'width': 0.053, 'blocks': 43}
+  Réunion B->R, block=7 day(s) {'lo': 0.939, 'hi': 0.996, 'width': 0.058, 'blocks': 24}
+  Réunion B->R, iid hours {'lo': 0.946, 'hi': 0.992, 'width': 0.047, 'blocks': 696}
